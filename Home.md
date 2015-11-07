@@ -1,3 +1,3 @@
-# Header 1 Giới thiệu về kỹ thuật Inspection
-# Header 2 Mô tả về kỹ thuật Inspection
-# Header 3 Quy trình thực hiện Inspection
+# Giới thiệu về kỹ thuật Inspection
+# Mô tả về kỹ thuật Inspection
+# Quy trình thực hiện Inspection
