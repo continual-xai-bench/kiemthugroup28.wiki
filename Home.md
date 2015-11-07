@@ -2,6 +2,7 @@
    Nguyễn Thành Đạt
 # II. Giới thiệu về kỹ thuật Inspection
    Inspection là một trong những loại kỹ thuật review được dùng phổ biến nhất trong dự án phần mềm. Mục đích của Inspection là làm các thành viên họp có sự đồng thuật cao về công việc đã làm được và phê chuẩn cho sử dụng trong dự án. Sản phẩm thường được inspection thường là tài liệu yêu cầu kỹ thuật của phầm mềm và kế hoạch test. Trong một inspection, một sản phẩm (code hoặc tài liệu yêu cầu) đã làm sẽ được chọn để đánh giá và một team họp để đánh giá sản phẩm đó.
+
    Trong một cuộc họp inspection, người điều hành sẽ dẫn dắt team đi từ trang này sang trang khác của sản phẩm. **Mục đính của buổi họp inspection là xác định và sửa chung các defect**. Người điều hành không thực sự đọc sản phẩm ra thành tiếng mà cung cấp thời gian team thời gian để đọc. Các thành viên của team phải tiến hành đọc sản phẩm trước khi tham gia vào cuộc họp inspection (trong thời gian chuẩn bị). Khi người điều hành đi qua từng trang sẽ hỏi mọi người defects trong trang đó, khi thực hiện xong defects hoặc không có defects sẽ được chuyển sang trang tiếp theo. Trước mỗi buổi họp, các thành viên trong team sẽ được phát một checklist để giúp họ xác định các defects. Checklist này là khác nhau đối với mỗi lại sản phẩm.
 # III. Quy trình thực hiện Inspection
 ## 1. Lên kế hoạch
