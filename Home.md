@@ -6,7 +6,7 @@
    Trong một cuộc họp inspection, người điều hành sẽ dẫn dắt team đi từ trang này sang trang khác của sản phẩm. **Mục đính của buổi họp inspection là xác định và sửa chung các defect**. Người điều hành không thực sự đọc sản phẩm ra thành tiếng mà cung cấp thời gian team thời gian để đọc. Các thành viên của team phải tiến hành đọc sản phẩm trước khi tham gia vào cuộc họp inspection (trong thời gian chuẩn bị). Khi người điều hành đi qua từng trang sẽ hỏi mọi người defects trong trang đó, khi thực hiện xong defects hoặc không có defects sẽ được chuyển sang trang tiếp theo. Trước mỗi buổi họp, các thành viên trong team sẽ được phát một checklist để giúp họ xác định các defects. Checklist này là khác nhau đối với mỗi lại sản phẩm.
 # III. Quy trình thực hiện Inspection
 ## 1. Lên kế hoạch
-    Được thực hiện bởi người điều hành. Trong quy trình này người điều hành phải xác định vấn đề, thời gian, địa điểm, sản phẩm, team nào sẽ tham gia vào buổi họp inspection , quá trình diễn ra gồm những phần gì?
+    
 ## 2. Tổng quan
     Tác giả của sản phẩm sẽ mô tả sản phẩm của mình. Ngoài ra, người điều hành xác nhận rằng mỗi thành viên trong nhóm đã đọc bản photo về sản phẩm, nếu có một người chưa đọc có thể buổi họp sẽ bị hủy.
 ## 3. Chuẩn bị
