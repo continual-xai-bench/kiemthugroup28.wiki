@@ -10,7 +10,7 @@ Thanh tra chứng tỏ là một kỹ thuật phát hiện lỗi hiệu quả tr
 
 # II. Quy trình thực hiện Inspection
 ## 1. Lên kế hoạch
-Người điều hành có nhiệm vụ sắp xếp thời gian, địa điểm và thông báo cho những người tham gia vào buổi họp, xác định những vấn đề cần họp.
+Người điều hành có nhiệm vụ sắp xếp thời gian, địa điểm và thông báo buổi họp. Bên cạnh đó, điều phối viên xác định những vấn đề khác: vai trò và nhiệm vụ của các thành viên tham gia buổi họp, những phần nào sẽ được kiểm tra, phương pháp tiếp cận.
 ## 2. Tổng quan
 Tác giả của sản phẩm sẽ mô tả sản phẩm của mình. Ngoài ra, người điều hành xác nhận rằng mỗi thành viên trong nhóm đã đọc bản photo về sản phẩm, nếu có một người chưa đọc có thể buổi họp sẽ bị hủy.
 ## 3. Chuẩn bị
