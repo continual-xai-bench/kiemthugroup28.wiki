@@ -1,8 +1,7 @@
 
 # I. Giới thiệu về Inspection (Thanh tra)
    Thanh tra là hoạt động có tính hình thức nhất của việc khảo sát mã nguồn (review). Việc này có tổ chức cao và đòi hỏi người tham gia phải được đào tạo bài bản. Thanh tra khác với phản biện chéo( Technical review) và thông qua(walkthrough) ở chỗ: người trình bày mã nguồn không phải là người viết mã nguồn. Điều này đòi hỏi người trình bày phải đọc và hiểu được tư liệu cần trình bày và sẽ cho ý kiến khách quan và thể hiện khác trong cuộc họp thanh tra. Những người khác được gọi là thanh tra viên. Nhiệm vụ của mỗi thanh tra viên là phản biện mã nguồn từ các khía cạnh và góc độ khác nhau: người kiểm thử, người bảo trì, người dùng. Điều này giúp việc đưa ra các quan điểm khác nhau về sản phẩm ra phản biện và thường xác định được các lỗi khác nhau của sản phẩm. 
-
-***
+**
 Trong buổi họp thanh tra, cần có 1 thanh tra viên duyệt mã nguồn từ đầu đến cuối (để đảm bảo mã nguồn được duyệt đầy đủ), một điều hành viên, một thư ký để đảm bảo các quy tắc được tuân thủ và buổi họp thanh ra được tiến hành hiệu quả.
 ## Sau buổi họp thanh tra, các thanh tra viên tổng kết thành 1 bản báo cáo các lỗi đã được xác định và điều cần làm để khác phục lỗi.
 ## Thanh tra chứng tỏ là một kỹ thuật phát hiện lỗi hiệu quả trong các sản phẩm phần mềm. Kỹ thuật này đang được sử dụng phổ biến.
