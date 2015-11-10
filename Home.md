@@ -12,7 +12,7 @@ Thanh tra chứng tỏ là một kỹ thuật phát hiện lỗi hiệu quả tr
 ## 1. Lên kế hoạch
 Người điều hành có nhiệm vụ sắp xếp thời gian, địa điểm và thông báo buổi họp. Bên cạnh đó, điều phối viên xác định những vấn đề khác: vai trò và nhiệm vụ của các thành viên tham gia buổi họp, những phần nào sẽ được kiểm tra, phương pháp tiếp cận.
 ## 2. Tổng quan
-Tác giả của sản phẩm sẽ mô tả sản phẩm của mình. Ngoài ra, người điều hành xác nhận rằng mỗi thành viên trong nhóm đã đọc bản photo về sản phẩm, nếu có một người chưa đọc có thể buổi họp sẽ bị hủy.
+Tác giả của sản phẩm sẽ mô tả tổng quan về sản phẩm của mình. 
 ## 3. Chuẩn bị
 Mỗi thành viên sẽ có một bản in sản phẩm trước buổi họp. Mỗi người sẽ tìm các defect và đánh dấu để đưa ra trong cuộc họp. Trong nhiều tổ chức, người điều hành yêu cầu mỗi thành viên phải gửi một danh sách các defect đã tìm thấy. Tất cả defect sẽ được gộp lại thành một bản ghi duy nhất và đưa tới toàn team. Bước này có thể làm giảm thời gian của cuộc họp bởi vì thay bằng tới toàn bộ sản phẩm đã làm ra qua từng trang, người điều hành chỉ tới bản ghi và tác giả của sản phẩm và thành viên để có thời gian giải quyết defects.
 ## 4. Họp inspection
