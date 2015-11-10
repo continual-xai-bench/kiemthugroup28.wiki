@@ -1,12 +1,13 @@
-# I. Các thành viên của nhóm
-   Nguyễn Thành Đạt
-# II. Giới thiệu về kỹ thuật Inspection
-   Inspection là một trong những loại kỹ thuật review được dùng phổ biến nhất trong dự án phần mềm. Mục đích của Inspection là làm các thành viên họp có sự đồng thuật cao về công việc đã làm được và phê chuẩn cho sử dụng trong dự án. Sản phẩm thường được inspection thường là tài liệu yêu cầu kỹ thuật của phầm mềm và kế hoạch test. Trong một inspection, một sản phẩm (code hoặc tài liệu yêu cầu) đã làm sẽ được chọn để đánh giá và một team họp để đánh giá sản phẩm đó.
 
-   Trong một cuộc họp inspection, người điều hành sẽ dẫn dắt team đi từ trang này sang trang khác của sản phẩm. **Mục đính của buổi họp inspection là xác định và sửa chung các defect**. Người điều hành không thực sự đọc sản phẩm ra thành tiếng mà cung cấp thời gian team thời gian để đọc. Các thành viên của team phải tiến hành đọc sản phẩm trước khi tham gia vào cuộc họp inspection (trong thời gian chuẩn bị). Khi người điều hành đi qua từng trang sẽ hỏi mọi người defects trong trang đó, khi thực hiện xong defects hoặc không có defects sẽ được chuyển sang trang tiếp theo. Trước mỗi buổi họp, các thành viên trong team sẽ được phát một checklist để giúp họ xác định các defects. Checklist này là khác nhau đối với mỗi lại sản phẩm.
-# III. Quy trình thực hiện Inspection
+# I. Giới thiệu về Inspection (Thanh tra)
+   Thanh tra là hoạt động có tính hình thức nhất của việc khảo sát mã nguồn (review). Việc này có tổ chức cao và đòi hỏi người tham gia phải được đào tạo bài bản. Thanh tra khác với phản biện chéo( Technical review) và thông qua(walkthrough) ở chỗ: người trình bày mã nguồn không phải là người viết mã nguồn. Điều này đòi hỏi người trình bày phải đọc và hiểu được tư liệu cần trình bày và sẽ cho ý kiến khách quan và thể hiện khác trong cuộc họp thanh tra. Những người khác được gọi là thanh tra viên. Nhiệm vụ của mỗi thanh tra viên là phản biện mã nguồn từ các khía cạnh và góc độ khác nhau: người kiểm thử, người bảo trì, người dùng. Điều này giúp việc đưa ra các quan điểm khác nhau về sản phẩm ra phản biện và thường xác định được các lỗi khác nhau của sản phẩm. 
+Trong buổi họp thanh tra, cần có 1 thanh tra viên duyệt mã nguồn từ đầu đến cuối (để đảm bảo mã nguồn được duyệt đầy đủ), một điều hành viên, một thư ký để đảm bảo các quy tắc được tuân thủ và buổi họp thanh ra được tiến hành hiệu quả.
+Sau buổi họp thanh tra, các thanh tra viên tổng kết thành 1 bản báo cáo các lỗi đã được xác định và điều cần làm để khác phục lỗi.
+Thanh tra chứng tỏ là một kỹ thuật phát hiện lỗi hiệu quả trong các sản phẩm phần mềm. Kỹ thuật này đang được sử dụng phổ biến.
+
+# II. Quy trình thực hiện Inspection
 ## 1. Lên kế hoạch
-Được thực hiện bởi người điều hành. Trong quy trình này người điều hành phải xác định vấn đề, thời gian, địa điểm, sản phẩm, team nào sẽ tham gia vào buổi họp inspection , quá trình diễn ra gồm những phần gì?
+Người điều hành có nhiệm vụ sắp xếp thời gian, địa điểm và thông báo cho những người tham gia vào buổi họp, xác định những vấn đề cần họp.
 ## 2. Tổng quan
 Tác giả của sản phẩm sẽ mô tả sản phẩm của mình. Ngoài ra, người điều hành xác nhận rằng mỗi thành viên trong nhóm đã đọc bản photo về sản phẩm, nếu có một người chưa đọc có thể buổi họp sẽ bị hủy.
 ## 3. Chuẩn bị
